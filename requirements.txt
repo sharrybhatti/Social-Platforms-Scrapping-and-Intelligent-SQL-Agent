@@ -1,0 +1,14 @@
+flask
+selenium
+DrissionPage
+gunicorn
+python-dotenv
+requests
+langchain==0.3.9
+langchain-openai==0.2.10
+langchain-community==0.3.9
+langgraph==0.2.53
+python-dotenv==1.0.1
+sqlalchemy==2.0.36
+webdriver_manager
+beautifulsoup4
